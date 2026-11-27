@@ -26,7 +26,7 @@ FABLE is not a chatbot wrapper: every action goes through real file, shell and g
 ## Installation
 
 ```powershell
-git clone <this-repo> fable
+git clone https://github.com/bounaaha/Fable-5.2-CLI
 cd fable
 npm install
 npm run build
