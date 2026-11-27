@@ -1,0 +1,52 @@
+{
+  "name": "fable-cli",
+  "version": "5.2.0",
+  "description": "FABLE 5.2 — an autonomous AI coding agent for the terminal, powered by Groq and GPT-OSS 120B.",
+  "type": "module",
+  "bin": {
+    "fable": "dist/cli/main.js"
+  },
+  "main": "dist/core/agent.js",
+  "files": [
+    "dist",
+    "README.md",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "tsx src/cli/main.tsx",
+    "build": "tsc -p tsconfig.json && node scripts/postbuild.mjs",
+    "start": "node dist/cli/main.js",
+    "link": "npm run build && npm link",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:live": "vitest run tests/live.groq.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "doctor": "node dist/cli/main.js --doctor"
+  },
+  "keywords": [
+    "ai",
+    "coding-agent",
+    "cli",
+    "groq",
+    "gpt-oss",
+    "terminal"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ink": "^8.0.0",
+    "react": "^19.3.1",
+    "string-width": "^8.1.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.3.3",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

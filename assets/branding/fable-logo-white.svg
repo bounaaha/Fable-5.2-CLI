@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120" role="img" aria-label="FABLE 5.2 logo (white)">
+  <rect width="420" height="120" fill="#0B0B0D" rx="12"/>
+  <g transform="translate(10,14) scale(0.75)" fill="#FFFFFF">
+    <rect x="26" y="18" width="16" height="92" rx="4"/>
+    <rect x="26" y="18" width="76" height="16" rx="4"/>
+    <rect x="26" y="58" width="52" height="14" rx="4"/>
+    <circle cx="102" cy="26" r="5"/>
+    <circle cx="78" cy="65" r="4.5"/>
+    <circle cx="34" cy="110" r="4"/>
+    <circle cx="34" cy="18" r="4"/>
+  </g>
+  <text x="132" y="78" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="52" font-weight="700" fill="#FFFFFF" letter-spacing="4">FABLE</text>
+  <text x="332" y="78" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="22" font-weight="500" fill="#FFFFFF">5.2</text>
+  <text x="134" y="100" font-family="'Inter', sans-serif" font-size="12" font-weight="400" fill="#FFFFFF" letter-spacing="3" opacity="0.7">AUTONOMOUS AI CODING AGENT</text>
+</svg>

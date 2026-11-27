@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="FABLE brand preview">
+  <rect width="900" height="520" fill="#0B0B0D"/>
+  <!-- Logo -->
+  <g transform="translate(40,40)">
+    <rect width="420" height="120" fill="#121216" rx="12"/>
+    <g transform="translate(10,14) scale(0.75)">
+      <rect x="26" y="18" width="16" height="92" rx="4" fill="#F07842"/>
+      <rect x="26" y="18" width="76" height="16" rx="4" fill="#F07842"/>
+      <rect x="26" y="58" width="52" height="14" rx="4" fill="#F07842"/>
+      <circle cx="102" cy="26" r="5" fill="#FF9B63"/>
+      <circle cx="78" cy="65" r="4.5" fill="#FF9B63"/>
+      <circle cx="34" cy="110" r="4" fill="#F07842"/>
+      <circle cx="34" cy="18" r="4" fill="#FF9B63"/>
+    </g>
+    <text x="132" y="78" font-family="'Space Grotesk', sans-serif" font-size="52" font-weight="700" fill="#F5F5F5" letter-spacing="4">FABLE</text>
+    <text x="332" y="78" font-family="'Space Grotesk', sans-serif" font-size="22" font-weight="500" fill="#F07842">5.2</text>
+    <text x="134" y="100" font-family="'Inter', sans-serif" font-size="12" fill="#9999A3" letter-spacing="3">AUTONOMOUS AI CODING AGENT</text>
+  </g>
+  <!-- Color palette -->
+  <text x="40" y="210" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#F5F5F5">Color palette</text>
+  <g transform="translate(40,230)">
+    <rect width="90" height="60" rx="8" fill="#0B0B0D" stroke="#292930"/>
+    <text x="45" y="80" font-family="'Inter', sans-serif" font-size="11" fill="#9999A3" text-anchor="middle">#0B0B0D</text>
+    <text x="45" y="96" font-family="'Inter', sans-serif" font-size="10" fill="#5A5A66" text-anchor="middle">Background</text>
+  </g>
+  <g transform="translate(150,230)">
+    <rect width="90" height="60" rx="8" fill="#121216" stroke="#292930"/>
+    <text x="45" y="80" font-family="'Inter', sans-serif" font-size="11" fill="#9999A3" text-anchor="middle">#121216</text>
+    <text x="45" y="96" font-family="'Inter', sans-serif" font-size="10" fill="#5A5A66" text-anchor="middle">Secondary</text>
+  </g>
+  <g transform="translate(260,230)">
+    <rect width="90" height="60" rx="8" fill="#18181D" stroke="#292930"/>
+    <text x="45" y="80" font-family="'Inter', sans-serif" font-size="11" fill="#9999A3" text-anchor="middle">#18181D</text>
+    <text x="45" y="96" font-family="'Inter', sans-serif" font-size="10" fill="#5A5A66" text-anchor="middle">Card</text>
+  </g>
+  <g transform="translate(370,230)">
+    <rect width="90" height="60" rx="8" fill="#F07842"/>
+    <text x="45" y="80" font-family="'Inter', sans-serif" font-size="11" fill="#9999A3" text-anchor="middle">#F07842</text>
+    <text x="45" y="96" font-family="'Inter', sans-serif" font-size="10" fill="#5A5A66" text-anchor="middle">Primary</text>
+  </g>
+  <g transform="translate(480,230)">
+    <rect width="90" height="60" rx="8" fill="#FF9B63"/>
+    <text x="45" y="80" font-family="'Inter', sans-serif" font-size="11" fill="#9999A3" text-anchor="middle">#FF9B63</text>
+    <text x="45" y="96" font-family="'Inter', sans-serif" font-size="10" fill="#5A5A66" text-anchor="middle">Secondary</text>
+  </g>
+  <g transform="translate(590,230)">
+    <rect width="90" height="60" rx="8" fill="#F5F5F5"/>
+    <text x="45" y="80" font-family="'Inter', sans-serif" font-size="11" fill="#9999A3" text-anchor="middle">#F5F5F5</text>
+    <text x="45" y="96" font-family="'Inter', sans-serif" font-size="10" fill="#5A5A66" text-anchor="middle">Text</text>
+  </g>
+  <g transform="translate(700,230)">
+    <rect width="90" height="60" rx="8" fill="#292930"/>
+    <text x="45" y="80" font-family="'Inter', sans-serif" font-size="11" fill="#9999A3" text-anchor="middle">#292930</text>
+    <text x="45" y="96" font-family="'Inter', sans-serif" font-size="10" fill="#5A5A66" text-anchor="middle">Border</text>
+  </g>
+  <!-- Typography note -->
+  <text x="40" y="380" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#F5F5F5">Typography</text>
+  <text x="40" y="408" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700" fill="#F07842">Space Grotesk — Branding &amp; Headings</text>
+  <text x="40" y="436" font-family="'Inter', sans-serif" font-size="16" fill="#F5F5F5">Inter — Interface text</text>
+  <text x="40" y="462" font-family="'JetBrains Mono', monospace" font-size="15" fill="#9999A3">JetBrains Mono — Terminal output &amp; code</text>
+  <!-- Icon row -->
+  <text x="40" y="500" font-family="'Inter', sans-serif" font-size="14" fill="#5A5A66">Icon (symbol only)</text>
+  <g transform="translate(200,470) scale(0.4)">
+    <rect x="13" y="9" width="8" height="46" rx="2" fill="#F07842"/>
+    <rect x="13" y="9" width="38" height="8" rx="2" fill="#F07842"/>
+    <rect x="13" y="29" width="26" height="7" rx="2" fill="#F07842"/>
+    <circle cx="51" cy="13" r="3" fill="#FF9B63"/>
+    <circle cx="39" cy="32" r="2.5" fill="#FF9B63"/>
+    <circle cx="17" cy="55" r="2" fill="#F07842"/>
+  </g>
+</svg>

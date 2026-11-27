@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="FABLE favicon">
+  <rect width="64" height="64" fill="#0B0B0D" rx="12"/>
+  <rect x="13" y="9" width="8" height="46" rx="2" fill="#F07842"/>
+  <rect x="13" y="9" width="38" height="8" rx="2" fill="#F07842"/>
+  <rect x="13" y="29" width="26" height="7" rx="2" fill="#F07842"/>
+  <circle cx="51" cy="13" r="3" fill="#FF9B63"/>
+  <circle cx="39" cy="32" r="2.5" fill="#FF9B63"/>
+  <circle cx="17" cy="55" r="2" fill="#F07842"/>
+</svg>
